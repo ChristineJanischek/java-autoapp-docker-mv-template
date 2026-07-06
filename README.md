@@ -399,3 +399,14 @@ git push
 Danach werden die Tests (sofern eingerichtet) meist automatisch ausgeführt und die Lehrkraft sieht deine Lösung.
 
 - [Schritt-für-Schritt-Anleitung: MVC-Prinzip und Test im Browser](./MVC_ANLEITUNG.md)
+
+<!-- CUSTOM_LICENSE_NOTICE_START -->
+## License
+
+This repository is licensed under a custom license.
+
+- Attribution required: Christine Janischek - https://emotionalspirit.de
+- Non-commercial use only
+- Use only within state school systems
+- Any other use requires explicit prior written permission
+<!-- CUSTOM_LICENSE_NOTICE_END -->
